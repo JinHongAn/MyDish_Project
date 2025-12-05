@@ -1,0 +1,34 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+dist/
+
+# React build
+build/
+.cache/
+public/*.map
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environments
+.env
+.env.local
+
+# OS
+.DS_Store
+
+# Logs
+*.log
+
+# IDE / Tools
+.vscode/
+.idea/
+
+# Misc
+*.sqlite3
